@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Hoan06/Hoan06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <!-- 1. Dòng chữ chạy tự động (Readme Typing SVG) -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=435&lines=Hi+there+%F0%9F%91%8B;I'm+Ho%C3%A0n+-+Backend+%26+Full-stack+Dev;Java+%7C+Spring+Boot+%7C+React+%7C+TypeScript" alt="Typing SVG" />
+  </a>
 
-Here are some ideas to get you started:
+  <br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <!-- 2. Dàn icon công nghệ (Skill Icons) -->
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,nodejs,mysql,postgres,docker,git,idea,vscode" />
+  </a>
+
+</div>
